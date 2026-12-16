@@ -1,0 +1,15 @@
+{
+  "name": "vincentbockaert",
+  "description": "Vincent Bockaert's personal agent skills.",
+  "owner": {
+    "name": "Vincent Bockaert",
+    "email": "mail@vincentbockaert.xyz"
+  },
+  "plugins": [
+    {
+      "name": "clanker",
+      "source": "./",
+      "description": "Personal agent skills shared across machines and subscriptions."
+    }
+  ]
+}

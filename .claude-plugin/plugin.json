@@ -1,0 +1,8 @@
+{
+  "name": "clanker",
+  "description": "Personal agent skills shared across machines and subscriptions.",
+  "author": {
+    "name": "Vincent Bockaert",
+    "email": "mail@vincentbockaert.xyz"
+  }
+}
